@@ -1,12 +1,14 @@
 import { useCallback, useState } from 'react';
-import { Alert, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { Alert, Platform, ScrollView, Share, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import * as DocumentPicker from 'expo-document-picker';
 import { useFocusEffect, useRouter } from 'expo-router';
 import { MaterialIcons } from '@expo/vector-icons';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { IS_STORE_RELEASE } from '../../lib/appMode';
 import ImportPlanModal from '../../components/ImportPlanModal';
 import { OnboardingTutorial } from '../../components/OnboardingTutorial';
+import { exportBackupJson, restoreBackupJson } from '../../lib/backupStorage';
 import { loadPreset2027Plan, PRESET_GROUP_2027 } from '../../lib/presetShiftPlan2027';
 import { clearAllAppData } from '../../lib/clearAppData';
 import { useAppTheme } from '../../lib/themeContext';
@@ -27,29 +29,111 @@ export default function SettingsIndex() {
     }, [])
   );
 
+  function showInfo(title: string, msg: string) {
+    if (Platform.OS === 'web') {
+      if (typeof window !== 'undefined') window.alert(`${title}\n\n${msg}`);
+      return;
+    }
+    Alert.alert(title, msg);
+  }
+
+  async function handleExportBackup() {
+    try {
+      const json = await exportBackupJson();
+      const dateStr = new Date().toISOString().slice(0, 10);
+      const filename = `myshiftplan-backup-${dateStr}.json`;
+      if (Platform.OS === 'web' && typeof document !== 'undefined') {
+        const blob = new Blob([json], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        showInfo('Sicherung gespeichert', `Die Datei "${filename}" wurde in deinen Downloads gespeichert.`);
+        return;
+      }
+      await Share.share({ message: json, title: filename });
+    } catch (e) {
+      showInfo('Fehler', e instanceof Error ? e.message : 'Sicherung fehlgeschlagen.');
+    }
+  }
+
+  async function handleRestoreBackup() {
+    try {
+      if (Platform.OS === 'web' && typeof document !== 'undefined') {
+        const input = document.createElement('input');
+        input.type = 'file';
+        input.accept = '.json,application/json';
+        input.onchange = () => {
+          const file = input.files?.[0];
+          if (!file) return;
+          void file.text().then(async (text) => {
+            try {
+              const count = await restoreBackupJson(text);
+              const g = await AsyncStorage.getItem('@shift_group');
+              if (g) setGroup(g);
+              showInfo('Wiederhergestellt', `${count} Datensätze (Schichtplan, Urlaub, Zeitkonten) wurden geladen.`);
+            } catch (err) {
+              showInfo('Fehler', err instanceof Error ? err.message : 'Datei konnte nicht geladen werden.');
+            }
+          });
+        };
+        input.click();
+        return;
+      }
+      const res = await DocumentPicker.getDocumentAsync({ type: 'application/json', copyToCacheDirectory: true });
+      if (res.canceled || !res.assets?.[0]?.uri) return;
+      const resp = await fetch(res.assets[0].uri);
+      const text = await resp.text();
+      const count = await restoreBackupJson(text);
+      const g = await AsyncStorage.getItem('@shift_group');
+      if (g) setGroup(g);
+      showInfo('Wiederhergestellt', `${count} Datensätze wurden geladen.`);
+    } catch (e) {
+      showInfo('Fehler', e instanceof Error ? e.message : 'Wiederherstellung fehlgeschlagen.');
+    }
+  }
+
   async function handleLoad2027() {
     await loadPreset2027Plan();
     setGroup(PRESET_GROUP_2027);
+    if (Platform.OS === 'web') {
+      showInfo('Geladen', 'Schichtplan 2027 (Gruppe 3R6C 02) wurde gespeichert.');
+      router.replace('/(calendar)/year-view?year=2027');
+      return;
+    }
     Alert.alert('Geladen', 'Schichtplan 2027 (Gruppe 3R6C 02) wurde gespeichert.', [
       { text: 'Zum Kalender', onPress: () => router.replace('/(calendar)/year-view?year=2027') },
     ]);
   }
 
   function handleClearAllData() {
+    const msg =
+      'Schichtplan, Überstunden, Urlaub, Lohnzettel und Gehaltswerte werden gelöscht. Theme und API-Key bleiben. Der 2027-Plan wird danach nicht automatisch neu geladen.';
+    const performClear = async () => {
+      await clearAllAppData();
+      setGroup(IS_STORE_RELEASE ? 'Mein Plan' : 'Kein Plan');
+      showInfo('Gelöscht', 'Alle App-Daten sind weg. Du kannst den Test neu starten.');
+    };
+    if (Platform.OS === 'web') {
+      if (typeof window !== 'undefined' && window.confirm(`Alle Daten löschen?\n\n${msg}`)) {
+        void performClear();
+      }
+      return;
+    }
     Alert.alert(
       'Alle Daten löschen',
-      'Schichtplan, Überstunden, Urlaub, Lohnzettel und Gehaltswerte werden gelöscht. Theme und API-Key bleiben. Der 2027-Plan wird danach nicht automatisch neu geladen.',
+      msg,
       [
         { text: 'Abbrechen', style: 'cancel' },
         {
           text: 'Löschen',
           style: 'destructive',
-          onPress: function () {
-            void (async () => {
-              await clearAllAppData();
-              setGroup(IS_STORE_RELEASE ? 'Mein Plan' : 'Kein Plan');
-              Alert.alert('Gelöscht', 'Alle App-Daten sind weg. Du kannst den Test neu starten.');
-            })();
+          onPress: () => {
+            void performClear();
           },
         },
       ]
@@ -255,6 +339,44 @@ export default function SettingsIndex() {
             styles.rowCard,
             { backgroundColor: colors.surfaceContainer, borderColor: colors.outlineVariant },
           ]}
+          onPress={() => void handleExportBackup()}
+        >
+          <MaterialIcons name="save-alt" size={22} color="#22c55e" />
+          <View style={styles.rowText}>
+            <Text style={[styles.rowTitle, { color: colors.onSurface }]}>
+              Sicherung speichern (Backup)
+            </Text>
+            <Text style={[styles.rowSub, { color: colors.onSurfaceVariant }]}>
+              Schichtplan, Urlaub & Zeitkonten als Datei im Handy sichern
+            </Text>
+          </View>
+          <MaterialIcons name="chevron-right" size={22} color={colors.onSurfaceVariant} />
+        </TouchableOpacity>
+
+        <TouchableOpacity
+          style={[
+            styles.rowCard,
+            { backgroundColor: colors.surfaceContainer, borderColor: colors.outlineVariant },
+          ]}
+          onPress={() => void handleRestoreBackup()}
+        >
+          <MaterialIcons name="restore" size={22} color={colors.primary} />
+          <View style={styles.rowText}>
+            <Text style={[styles.rowTitle, { color: colors.onSurface }]}>
+              Sicherung wiederherstellen
+            </Text>
+            <Text style={[styles.rowSub, { color: colors.onSurfaceVariant }]}>
+              Gespeicherte Backup-Datei (.json) wieder in die App laden
+            </Text>
+          </View>
+          <MaterialIcons name="chevron-right" size={22} color={colors.onSurfaceVariant} />
+        </TouchableOpacity>
+
+        <TouchableOpacity
+          style={[
+            styles.rowCard,
+            { backgroundColor: colors.surfaceContainer, borderColor: colors.outlineVariant },
+          ]}
           onPress={handleClearAllData}
         >
           <MaterialIcons name="delete-forever" size={22} color="#FF3B30" />
@@ -295,7 +417,7 @@ export default function SettingsIndex() {
       <ImportPlanModal
         visible={showImportModal}
         onClose={() => setShowImportModal(false)}
-        year={2026}
+        year={2027}
         onApplied={() => {
           setShowImportModal(false);
           router.replace('/(calendar)/year-view');
