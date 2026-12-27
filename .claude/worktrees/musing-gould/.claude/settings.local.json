@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"const s = require\\('C:/Users/ecevi/OneDrive/Desktop/shiftplanner-test/server.js'\\); \")",
+      "Bash(node --check \"C:/Users/ecevi/OneDrive/Desktop/shiftplanner-test/server.js\")"
+    ]
+  }
+}

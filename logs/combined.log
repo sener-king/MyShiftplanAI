@@ -1,0 +1,222 @@
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"Analyse gestartet","request_id":"5355f188f0767dde","type":"payslip"}
+{"error":"404 {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-haiku-4-20250514\"},\"request_id\":\"req_011CamaXmoe9tE59qAKiVDt3\"}","level":"error","message":"Haiku-Analyse Fehler"}
+{"error":"404 {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-haiku-4-20250514\"},\"request_id\":\"req_011CamaXmoe9tE59qAKiVDt3\"}","level":"error","message":"API Fehler","request_id":"5355f188f0767dde"}
+{"level":"info","message":"Analyse gestartet","request_id":"9039862b1607b4d2","type":"payslip"}
+{"error":"404 {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-haiku-4-20250514\"},\"request_id\":\"req_011CamaZ1SxpTzB2jJjU7Mgp\"}","level":"error","message":"Haiku-Analyse Fehler"}
+{"error":"404 {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-haiku-4-20250514\"},\"request_id\":\"req_011CamaZ1SxpTzB2jJjU7Mgp\"}","level":"error","message":"API Fehler","request_id":"9039862b1607b4d2"}
+{"level":"info","message":"Analyse gestartet","request_id":"bc25bc1f0a2d3e8b","type":"payslip"}
+{"error":"404 {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-haiku-4-20250514\"},\"request_id\":\"req_011CamaZ9zR4rGFaiZvQjnJ7\"}","level":"error","message":"Haiku-Analyse Fehler"}
+{"error":"404 {\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: claude-haiku-4-20250514\"},\"request_id\":\"req_011CamaZ9zR4rGFaiZvQjnJ7\"}","level":"error","message":"API Fehler","request_id":"bc25bc1f0a2d3e8b"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"Analyse gestartet","request_id":"8cd791ab8deda6e2","type":"payslip"}
+{"level":"info","message":"Analyse gestartet","request_id":"2e55019d74fa6377","type":"payslip"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"Analyse gestartet","request_id":"e9f7ec86feb382d2","type":"payslip"}
+{"level":"info","message":"Analyse gestartet","request_id":"75863d150d9818b0","type":"payslip"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"Analyse gestartet","request_id":"34295cc67f7c45bc","type":"payslip"}
+{"level":"info","message":"Analyse gestartet","request_id":"719ffc7ca74a764f","type":"payslip"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"Analyse gestartet","request_id":"dcc51570cbc781e0","type":"payslip"}
+{"level":"info","message":"Analyse gestartet","request_id":"a56706cf33ffb028","type":"payslip"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"Analyse gestartet","request_id":"ccda9f672dc7d8fb","type":"payslip"}
+{"level":"info","message":"Analyse gestartet","request_id":"6cd38a7c4038d914","type":"payslip"}
+{"level":"info","message":"Analyse gestartet","request_id":"39178bf1db23b258","type":"schichtplan_gruppe"}
+{"error":"400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Could not process image\"},\"request_id\":\"req_011Can1V7Z7rL4BQmQwsCYNF\"}","level":"error","message":"Haiku-Analyse Fehler"}
+{"error":"400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Could not process image\"},\"request_id\":\"req_011Can1V7Z7rL4BQmQwsCYNF\"}","level":"error","message":"API Fehler","request_id":"39178bf1db23b258"}
+{"level":"info","message":"Analyse gestartet","request_id":"9500643d131d2d96","type":"schichtplan_gruppe"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"error":"400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Could not process image\"},\"request_id\":\"req_011CaoTMvoJEdcKvk8SzkWFA\"}","level":"error","message":"Schichtplan-Analyse Fehler","request_id":"80b740e11b79a51e"}
+{"error":"Expected ',' or '}' after property value in JSON at position 5700 (line 66 column 8)","level":"error","message":"Schichtplan-Analyse Fehler","request_id":"e27420e7f173dab2"}
+{"error":"400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Could not process image\"},\"request_id\":\"req_011CaoTxZoDeuvZEtvyBHfRQ\"}","level":"error","message":"Schichtplan-Analyse Fehler","request_id":"1844082c6fb361bc"}
+{"error":"400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Could not process image\"},\"request_id\":\"req_011CaoTyG7skf7t1BuqiUdQi\"}","level":"error","message":"Schichtplan-Analyse Fehler","request_id":"a602c71179ee8092"}
+{"error":"400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Could not process image\"},\"request_id\":\"req_011CaoTzA2nSNDeDp3A28Yo1\"}","level":"error","message":"Schichtplan-Analyse Fehler","request_id":"df3903fe2d767fc6"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"error":"Expected ',' or '}' after property value in JSON at position 5793 (line 72 column 6)","level":"error","message":"Schichtplan-Analyse Fehler","request_id":"7257b793cc48c36d"}
+{"error":"Expected ',' or '}' after property value in JSON at position 5460 (line 64 column 8)","level":"error","message":"Schichtplan-Analyse Fehler","request_id":"e56ce3a2dad9df95"}
+{"error":"Expected ',' or '}' after property value in JSON at position 5851 (line 73 column 6)","level":"error","message":"Schichtplan-Analyse Fehler","request_id":"a5081c9f28f49c1f"}
+{"error":"Expected ',' or '}' after property value in JSON at position 5909 (line 74 column 6)","level":"error","message":"Schichtplan-Analyse Fehler","request_id":"3c6e9cfff694ab65"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"filename":"Schichtenplan%202026.pdf","level":"info","message":"Schichtplan-Analyse gestartet","mime":"application/pdf","request_id":"53e5efbbe27c250f","size":1178552,"type":"schichtplan_gruppe"}
+{"filename":"34839.jpg","level":"info","message":"Schichtplan-Analyse gestartet","mime":"image/jpeg","request_id":"3e8a718c80478a38","size":238132,"type":"schichtplan_gruppe"}
+{"filename":"Schichtenplan%202026.pdf","level":"info","message":"Schichtplan-Analyse gestartet","mime":"application/pdf","request_id":"b513e11bc6e5cffe","size":1178552,"type":"schichtplan_gruppe"}
+{"filename":"45825.jpg","level":"info","message":"Schichtplan-Analyse gestartet","mime":"image/jpeg","request_id":"f6acb42df310dc52","size":1178900,"type":"schichtplan_persoenlich"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"filename":"49333.jpg","level":"info","message":"Schichtplan-Analyse gestartet","mime":"image/jpeg","request_id":"ee8443730ffdc502","size":404093,"type":"schichtplan_gruppe"}
+{"filename":"49333.jpg","level":"info","message":"Schichtplan-Analyse gestartet","mime":"image/jpeg","request_id":"3df0e422476c9751","size":404093,"type":"schichtplan_gruppe"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://localhost:3000"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://0.0.0.0:3000 (Handy im WLAN: PC-IP:3000, Firewall ggf. freigeben)"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://0.0.0.0:3000 (Handy im WLAN: PC-IP:3000, Firewall ggf. freigeben)"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"error":"models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","level":"warn","message":"Schichtplan Modell fehlgeschlagen","model":"gemini-1.5-flash","request_id":"860859a4d335885a"}
+{"error":"models/gemini-2.5-flash-preview-04-17 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","level":"warn","message":"Schichtplan Modell fehlgeschlagen","model":"gemini-2.5-flash-preview-04-17","request_id":"860859a4d335885a"}
+{"error":"models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","level":"warn","message":"Schichtplan Modell fehlgeschlagen","model":"gemini-1.5-flash","request_id":"447cb5d6958635f7"}
+{"error":"models/gemini-2.5-flash-preview-04-17 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","level":"warn","message":"Schichtplan Modell fehlgeschlagen","model":"gemini-2.5-flash-preview-04-17","request_id":"447cb5d6958635f7"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://0.0.0.0:3000 (Handy im WLAN: PC-IP:3000, Firewall ggf. freigeben)"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://0.0.0.0:3000 (Handy im WLAN: PC-IP:3000, Firewall ggf. freigeben)"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"error":"models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","level":"warn","message":"Schichtplan Modell fehlgeschlagen","model":"gemini-1.5-flash","request_id":"a441b10b58138207"}
+{"error":"models/gemini-2.5-flash-preview-04-17 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","level":"warn","message":"Schichtplan Modell fehlgeschlagen","model":"gemini-2.5-flash-preview-04-17","request_id":"a441b10b58138207"}
+{"gruppen":1,"level":"info","message":"Schichtplan normalisiert","request_id":"a441b10b58138207","schicht_zellen":0}
+{"level":"info","message":"🚀 Haiku API läuft auf http://0.0.0.0:3000 (Handy im WLAN: PC-IP:3000, Firewall ggf. freigeben)"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"error":"models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","level":"warn","message":"Schichtplan Modell fehlgeschlagen","model":"gemini-1.5-flash","request_id":"946ad3946ce66790"}
+{"error":"models/gemini-2.5-flash-preview-04-17 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","level":"warn","message":"Schichtplan Modell fehlgeschlagen","model":"gemini-2.5-flash-preview-04-17","request_id":"946ad3946ce66790"}
+{"gruppen":1,"level":"info","message":"Schichtplan normalisiert","request_id":"946ad3946ce66790","schicht_zellen":0}
+{"error":"models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","level":"warn","message":"Schichtplan Modell fehlgeschlagen","model":"gemini-1.5-flash","request_id":"9e9f82f9d2141c4b"}
+{"error":"models/gemini-2.5-flash-preview-04-17 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","level":"warn","message":"Schichtplan Modell fehlgeschlagen","model":"gemini-2.5-flash-preview-04-17","request_id":"9e9f82f9d2141c4b"}
+{"gruppen":1,"level":"info","message":"Schichtplan normalisiert","request_id":"9e9f82f9d2141c4b","schicht_zellen":0}
+{"level":"info","message":"🚀 Haiku API läuft auf http://0.0.0.0:3000 (Handy im WLAN: PC-IP:3000, Firewall ggf. freigeben)"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"error":"models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","level":"warn","message":"Schichtplan Modell fehlgeschlagen","model":"gemini-1.5-flash","request_id":"481ea920f7ac3cca"}
+{"error":"models/gemini-2.5-flash-preview-04-17 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","level":"warn","message":"Schichtplan Modell fehlgeschlagen","model":"gemini-2.5-flash-preview-04-17","request_id":"481ea920f7ac3cca"}
+{"gruppen":3,"level":"info","message":"Schichtplan normalisiert","request_id":"481ea920f7ac3cca","schicht_zellen":117}
+{"level":"info","message":"🚀 Haiku API läuft auf http://0.0.0.0:3000 (Handy im WLAN: PC-IP:3000, Firewall ggf. freigeben)"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://0.0.0.0:3000 (Handy im WLAN: PC-IP:3000, Firewall ggf. freigeben)"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://0.0.0.0:3000 (Handy im WLAN: PC-IP:3000, Firewall ggf. freigeben)"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"error":"models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","level":"warn","message":"Schichtplan Modell fehlgeschlagen","model":"gemini-1.5-flash","request_id":"af63aae413052ae1"}
+{"error":"models/gemini-2.5-flash-preview-04-17 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","level":"warn","message":"Schichtplan Modell fehlgeschlagen","model":"gemini-2.5-flash-preview-04-17","request_id":"af63aae413052ae1"}
+{"level":"info","message":"Schichtplan model raw response","model":"claude-sonnet-4-5-20250929","parsed_data_head":"{\"werk\":\"MGB-A\",\"plan_nr\":\"3R6C\",\"jahr\":2026,\"legende\":{\"T\":\"Tag/Frühschicht\",\"F\":\"Frühschicht\",\"S\":\"Spätschicht\",\"N\":\"Nachtschicht\",\"G\":\"Gleitzeit\"},\"markierte_gruppe\":\"3R6C 02\",\"gruppen\":[\"3R6C 01\",\"3R6C 02\",\"3R6C 03\"],\"schichten\":[{\"date\":\"2026-01-05\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},{\"date\":\"2026-01-06\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},{\"date\":\"2026-01-07\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},{\"date\":\"2026-01-08\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},{\"date\":\"2026-01-09\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},{\"date\":\"2026-01-12\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},{\"date\":\"2026-01-13\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},{\"date\":\"2026-01-14\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},{\"date\":\"2026-01-15\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},{\"date\":\"2026-01-19\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},{\"date\":\"2026-01-20\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},{\"date\":\"2026-01-21\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},{\"date\":\"2026-01-22\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},{\"date\":\"2026-01-23\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},{\"date\":\"2026-01-26\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},{\"date\":\"2026-01-27\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},{\"date\":\"2026-01-28\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},{\"date\":\"2026-01-29\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},{\"date\":\"2026-01-30\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},{\"date\":\"2026-01-02\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},{\"date\":\"2026-01-05\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},{\"date\":\"2026-01-06\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},{\"date\":\"2026-01-07\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},{\"date\":\"2026-01-08\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},{\"date\":\"2026-01-12\",\"gruppe\":\"3R6C 02\",\"shift\":\"S\"},{\"date\":\"2026-01-13\",\"gruppe\":\"3R6C 02\",\"shift\":\"S\"},{\"date\":\"2026-01-14\",\"gruppe\":\"3R6C 02\",\"shift\":\"S\"},{\"date\":\"2026-01-15\",\"gruppe\":\"3R6C 02\",\"shift\":\"S\"},{\"date\":\"2026-01-16\",\"gruppe\":\"3R6C 02\",\"shift\":\"S\"},{\"date\":\"2026-01-19\",\"gruppe\":\"3R6C 02\",\"shift\":\"F\"},{\"date\":\"2026-01-20\",\"gruppe\":\"3R6C 02\",\"shift\":\"F\"},{\"date\":\"2026-01-21\",\"gruppe\":\"3R6C 02\",\"shift\":\"F\"},{\"date\":\"2026-01-22\",\"gruppe\":\"3R6C 02\",\"shift\":\"F\"},{\"date\":\"2026-01-26\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},{\"date\":\"2026-01-27\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},{\"date\":\"2026-01-28\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},{\"date\":\"2026-01-29\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},{\"date\":\"2026-01-30\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},{\"date\":\"2026-01-02\",\"gruppe\":\"3R6C 03\",\"shift\":\"F\"},{\"date\":\"2026-01-05\",\"gruppe\":\"3R6C 03\",\"shift\":\"F\"},{\"date\":\"2026-01-06\",\"gruppe\":\"3R6C 03\",\"shift\":\"F\"},{\"date\":\"2026-01-07\",\"gruppe\":\"3R6C 03\",\"shift\":\"F\"},{\"date\":\"2026-01-08\",\"gruppe\":\"3R6C 03\",","raw_response_head":"```json\n{\n  \"werk\": \"MGB-A\",\n  \"plan_nr\": \"3R6C\",\n  \"jahr\": 2026,\n  \"legende\": {\n    \"T\": \"Tag/Frühschicht\",\n    \"F\": \"Frühschicht\",\n    \"S\": \"Spätschicht\",\n    \"N\": \"Nachtschicht\",\n    \"G\": \"Gleitzeit\"\n  },\n  \"markierte_gruppe\": \"3R6C 02\",\n  \"gruppen\": [\"3R6C 01\", \"3R6C 02\", \"3R6C 03\"],\n  \"schichten\": [\n    {\"date\":\"2026-01-05\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-06\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-07\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-08\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-09\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-12\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},\n    {\"date\":\"2026-01-13\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},\n    {\"date\":\"2026-01-14\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},\n    {\"date\":\"2026-01-15\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},\n    {\"date\":\"2026-01-19\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-20\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-21\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-22\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-23\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-26\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},\n    {\"date\":\"2026-01-27\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},\n    {\"date\":\"2026-01-28\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},\n    {\"date\":\"2026-01-29\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},\n    {\"date\":\"2026-01-30\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},\n    {\"date\":\"2026-01-02\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},\n    {\"date\":\"2026-01-05\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},\n    {\"date\":\"2026-01-06\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},\n    {\"date\":\"2026-01-07\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},\n    {\"date\":\"2026-01-08\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},\n    {\"date\":\"2026-01-12\",\"gruppe\":\"3R6C 02\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-13\",\"gruppe\":\"3R6C 02\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-14\",\"gruppe\":\"3R6C 02\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-15\",\"gruppe\":\"3R6C 02\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-16\",\"gruppe\":\"3R6C 02\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-19\",\"gruppe\":\"3R6C 02\",\"shift\":\"F\"},\n    {\"date\":\"2026-01-20\",\"gruppe\":\"3R6C 02\",\"shift\":\"F\"},\n    {\"date\":\"2026-01-21\",\"gruppe\":\"3R6C 02\",\"shift\":\"F\"},\n    {\"date\":\"2026-01-22\",\"gruppe\":\"3R6C 02\",\"shift\":\"F\"},\n    {\"date\":\"2026-01-26\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},\n    {\"date\":\"2026-01-27\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},\n    {\"date\":\"2026-01-28\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},\n    {\"date\":\"2026-01-29\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},\n    {\"date\":\"2026-01-30\",\"gruppe\":\"3R6C 02\",\"shi","raw_response_len":3736,"request_id":"af63aae413052ae1"}
+{"gruppen":3,"level":"info","message":"Schichtplan normalisiert","request_id":"af63aae413052ae1","schicht_zellen":59}
+{"level":"info","message":"🚀 Haiku API läuft auf http://0.0.0.0:3000 (Handy im WLAN: PC-IP:3000, Firewall ggf. freigeben)"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"error":"models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","level":"warn","message":"Schichtplan Modell fehlgeschlagen","model":"gemini-1.5-flash","request_id":"7016ec8d59f5c361"}
+{"error":"models/gemini-2.5-flash-preview-04-17 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","level":"warn","message":"Schichtplan Modell fehlgeschlagen","model":"gemini-2.5-flash-preview-04-17","request_id":"7016ec8d59f5c361"}
+{"level":"info","message":"Schichtplan model raw response","model":"claude-sonnet-4-5-20250929","parsed_data_head":"{\"werk\":\"MGB-A\",\"plan_nr\":\"3R6C\",\"jahr\":2026,\"legende\":{\"T\":\"Tag/Frühschicht\",\"F\":\"Frühschicht\",\"S\":\"Spätschicht\",\"N\":\"Nachtschicht\",\"G\":\"Gleitzeit\"},\"markierte_gruppe\":\"3R6C 02\",\"gruppen\":[\"3R6C 01\",\"3R6C 02\",\"3R6C 03\"],\"schichten\":[{\"date\":\"2026-01-05\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},{\"date\":\"2026-01-06\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},{\"date\":\"2026-01-07\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},{\"date\":\"2026-01-08\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},{\"date\":\"2026-01-09\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},{\"date\":\"2026-01-12\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},{\"date\":\"2026-01-13\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},{\"date\":\"2026-01-14\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},{\"date\":\"2026-01-15\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},{\"date\":\"2026-01-16\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},{\"date\":\"2026-01-19\",\"gruppe\":\"3R6C 01\",\"shift\":\"N\"},{\"date\":\"2026-01-20\",\"gruppe\":\"3R6C 01\",\"shift\":\"N\"},{\"date\":\"2026-01-21\",\"gruppe\":\"3R6C 01\",\"shift\":\"N\"},{\"date\":\"2026-01-22\",\"gruppe\":\"3R6C 01\",\"shift\":\"N\"},{\"date\":\"2026-01-26\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},{\"date\":\"2026-01-27\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},{\"date\":\"2026-01-28\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},{\"date\":\"2026-01-29\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},{\"date\":\"2026-01-30\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},{\"date\":\"2026-01-02\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},{\"date\":\"2026-01-05\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},{\"date\":\"2026-01-06\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},{\"date\":\"2026-01-07\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},{\"date\":\"2026-01-08\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},{\"date\":\"2026-01-12\",\"gruppe\":\"3R6C 02\",\"shift\":\"S\"},{\"date\":\"2026-01-13\",\"gruppe\":\"3R6C 02\",\"shift\":\"S\"},{\"date\":\"2026-01-14\",\"gruppe\":\"3R6C 02\",\"shift\":\"S\"},{\"date\":\"2026-01-15\",\"gruppe\":\"3R6C 02\",\"shift\":\"S\"},{\"date\":\"2026-01-16\",\"gruppe\":\"3R6C 02\",\"shift\":\"S\"},{\"date\":\"2026-01-19\",\"gruppe\":\"3R6C 02\",\"shift\":\"F\"},{\"date\":\"2026-01-20\",\"gruppe\":\"3R6C 02\",\"shift\":\"F\"},{\"date\":\"2026-01-21\",\"gruppe\":\"3R6C 02\",\"shift\":\"F\"},{\"date\":\"2026-01-22\",\"gruppe\":\"3R6C 02\",\"shift\":\"F\"},{\"date\":\"2026-01-23\",\"gruppe\":\"3R6C 02\",\"shift\":\"F\"},{\"date\":\"2026-01-26\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},{\"date\":\"2026-01-27\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},{\"date\":\"2026-01-28\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},{\"date\":\"2026-01-29\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},{\"date\":\"2026-01-30\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},{\"date\":\"2026-01-02\",\"gruppe\":\"3R6C 03\",\"shift\":\"S\"},{\"date\":\"2026-01-05\",\"gruppe\":\"3R6C 03\",\"shift\":\"S\"},{\"date\":\"2026-01-06\",\"gruppe\":\"3R6C 03\",\"shift\":\"S\"},{\"date\":\"2026-01-07\",\"gruppe\":\"3R6C 03\",","raw_response_head":"```json\n{\n  \"werk\": \"MGB-A\",\n  \"plan_nr\": \"3R6C\",\n  \"jahr\": 2026,\n  \"legende\": {\n    \"T\": \"Tag/Frühschicht\",\n    \"F\": \"Frühschicht\",\n    \"S\": \"Spätschicht\",\n    \"N\": \"Nachtschicht\",\n    \"G\": \"Gleitzeit\"\n  },\n  \"markierte_gruppe\": \"3R6C 02\",\n  \"gruppen\": [\"3R6C 01\", \"3R6C 02\", \"3R6C 03\"],\n  \"schichten\": [\n    {\"date\":\"2026-01-05\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-06\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-07\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-08\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-09\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-12\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},\n    {\"date\":\"2026-01-13\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},\n    {\"date\":\"2026-01-14\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},\n    {\"date\":\"2026-01-15\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},\n    {\"date\":\"2026-01-16\",\"gruppe\":\"3R6C 01\",\"shift\":\"F\"},\n    {\"date\":\"2026-01-19\",\"gruppe\":\"3R6C 01\",\"shift\":\"N\"},\n    {\"date\":\"2026-01-20\",\"gruppe\":\"3R6C 01\",\"shift\":\"N\"},\n    {\"date\":\"2026-01-21\",\"gruppe\":\"3R6C 01\",\"shift\":\"N\"},\n    {\"date\":\"2026-01-22\",\"gruppe\":\"3R6C 01\",\"shift\":\"N\"},\n    {\"date\":\"2026-01-26\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-27\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-28\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-29\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-30\",\"gruppe\":\"3R6C 01\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-02\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},\n    {\"date\":\"2026-01-05\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},\n    {\"date\":\"2026-01-06\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},\n    {\"date\":\"2026-01-07\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},\n    {\"date\":\"2026-01-08\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},\n    {\"date\":\"2026-01-12\",\"gruppe\":\"3R6C 02\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-13\",\"gruppe\":\"3R6C 02\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-14\",\"gruppe\":\"3R6C 02\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-15\",\"gruppe\":\"3R6C 02\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-16\",\"gruppe\":\"3R6C 02\",\"shift\":\"S\"},\n    {\"date\":\"2026-01-19\",\"gruppe\":\"3R6C 02\",\"shift\":\"F\"},\n    {\"date\":\"2026-01-20\",\"gruppe\":\"3R6C 02\",\"shift\":\"F\"},\n    {\"date\":\"2026-01-21\",\"gruppe\":\"3R6C 02\",\"shift\":\"F\"},\n    {\"date\":\"2026-01-22\",\"gruppe\":\"3R6C 02\",\"shift\":\"F\"},\n    {\"date\":\"2026-01-23\",\"gruppe\":\"3R6C 02\",\"shift\":\"F\"},\n    {\"date\":\"2026-01-26\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},\n    {\"date\":\"2026-01-27\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},\n    {\"date\":\"2026-01-28\",\"gruppe\":\"3R6C 02\",\"shift\":\"N\"},\n    {\"date\":\"2026-01-29\",\"gruppe\":\"3R6C 02\",\"shi","raw_response_len":3504,"request_id":"7016ec8d59f5c361"}
+{"gruppen":3,"level":"info","message":"Schichtplan normalisiert","request_id":"7016ec8d59f5c361","schicht_zellen":55}
+{"level":"info","message":"🚀 Haiku API läuft auf http://0.0.0.0:3000 (Handy im WLAN: PC-IP:3000, Firewall ggf. freigeben)"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://0.0.0.0:3000 (Handy im WLAN: PC-IP:3000, Firewall ggf. freigeben)"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"level":"info","message":"🚀 Haiku API läuft auf http://0.0.0.0:3000 (Handy im WLAN: PC-IP:3000, Firewall ggf. freigeben)"}
+{"level":"info","message":"📚 API Docs: http://localhost:3000/api/info"}
+{"level":"info","message":"🏥 Health Check: http://localhost:3000/health"}
+{"error":"[GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","level":"error","message":"Schichtplan Fehler","request_id":"7d9e426d20941b17"}
+{"error":"[GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","level":"error","message":"Schichtplan Fehler","request_id":"fe9f14315b899517"}
+{"error":"[GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","level":"error","message":"Schichtplan Fehler","request_id":"eca4035cf116f088"}
+{"error":"[GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","level":"error","message":"Schichtplan Fehler","request_id":"9e1d81fb81c569b3"}
