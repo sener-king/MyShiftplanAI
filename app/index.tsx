@@ -1,5 +1,1 @@
-import { Redirect } from 'expo-router';
-
-export default function IndexRedirect() {
-  return <Redirect href="/(calendar)/year-view" />;
-}
+export { default } from './(calendar)/year-view';

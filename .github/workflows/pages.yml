@@ -32,8 +32,26 @@ jobs:
       - name: Build PWA
         run: npm run build:pwa
 
-      - name: Add .nojekyll for _expo assets
-        run: touch dist/.nojekyll
+      - name: Inject PWA manifest, Service Worker, SPA 404 fallback, and .nojekyll
+        run: |
+          node -e '
+            const fs = require("fs");
+            const p = "dist/index.html";
+            let html = fs.readFileSync(p, "utf8");
+            const pwaTags = [
+              "<meta name=\"theme-color\" content=\"#11141a\" />",
+              "<meta name=\"apple-mobile-web-app-capable\" content=\"yes\" />",
+              "<meta name=\"apple-mobile-web-app-status-bar-style\" content=\"black-translucent\" />",
+              "<meta name=\"apple-mobile-web-app-title\" content=\"MyShiftplan AI\" />",
+              "<link rel=\"manifest\" href=\"/MyShiftplanAI/manifest.json\" />",
+              "<link rel=\"apple-touch-icon\" href=\"/MyShiftplanAI/icon-192.png\" />",
+              "<script>if(\"serviceWorker\" in navigator){window.addEventListener(\"load\",function(){navigator.serviceWorker.register(\"/MyShiftplanAI/sw.js\").catch(function(){});});}</script>"
+            ].join("\n    ");
+            html = html.replace("</head>", "    " + pwaTags + "\n  </head>");
+            fs.writeFileSync(p, html);
+            fs.copyFileSync(p, "dist/404.html");
+          '
+          touch dist/.nojekyll
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
