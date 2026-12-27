@@ -2,6 +2,7 @@ import { useCallback, useMemo, useState } from 'react';
 import {
   Alert,
   Modal,
+  Platform,
   ScrollView,
   StyleSheet,
   Text,
@@ -53,7 +54,7 @@ function formatHours(h: number): string {
 export default function OvertimeScreen() {
   const router = useRouter();
   const insets = useSafeAreaInsets();
-  const [year, setYear] = useState(2026);
+  const [year, setYear] = useState(2027);
   const [viewMode, setViewMode] = useState<'month' | 'year'>('month');
   const [selectedMonth, setSelectedMonth] = useState(1);
   const [overtimeMap, setOvertimeMap] = useState<OvertimeMap>({});
@@ -173,9 +174,16 @@ export default function OvertimeScreen() {
   }
 
   function handleDeleteOvertime(date: string, hours: number) {
+    const msg = `${formatGermanDate(date)} (+${formatHours(hours)}) entfernen?`;
+    if (Platform.OS === 'web') {
+      if (typeof window !== 'undefined' && window.confirm(msg)) {
+        void removeOvertimeEntry(date).then(setOvertimeMap);
+      }
+      return;
+    }
     Alert.alert(
       'Überstunden löschen?',
-      `${formatGermanDate(date)} (+${formatHours(hours)}) entfernen?`,
+      msg,
       [
         { text: 'Abbrechen', style: 'cancel' },
         {

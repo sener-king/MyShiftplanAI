@@ -14,7 +14,7 @@ export default function ShiftStatsScreen() {
   const insets = useSafeAreaInsets();
   const { colors } = useAppTheme();
   const [plan, setPlan] = useState<ShiftPlanMap>({});
-  const [year, setYear] = useState(2026);
+  const [year, setYear] = useState(2027);
 
   useFocusEffect(
     useCallback(() => {

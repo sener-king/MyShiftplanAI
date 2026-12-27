@@ -238,7 +238,7 @@ export default function YearView() {
 
   const monthStats = useMemo(() => {
     const prefix = `${year}-${pad(month + 1)}-`;
-    const counts = { F: 0, S: 0, N: 0, FREE: 0, HOLIDAY: 0, AZV: 0 };
+    const counts = { F: 0, S: 0, N: 0, FREE: 0, HOLIDAY: 0, AZV: 0, MINUS: 0, PLUS: 0 };
     for (const [k, v] of Object.entries(plan)) {
       if (!k.startsWith(prefix)) continue;
       if (v === 'F') counts.F++;
@@ -246,6 +246,8 @@ export default function YearView() {
       else if (v === 'N') counts.N++;
       else if (v === 'HOLIDAY') counts.HOLIDAY++;
       else if (v === 'AZV') counts.AZV++;
+      else if (v === 'MINUS') counts.MINUS++;
+      else if (v === 'PLUS') counts.PLUS++;
       else if (v === 'FREE') counts.FREE++;
     }
     return counts;
@@ -257,10 +259,16 @@ export default function YearView() {
   }
 
   async function saveShiftForDate(dateKey: string, code: string) {
+    const prevCode = plan[dateKey];
     const next = { ...plan, [dateKey]: code };
     setPlan(next);
     await AsyncStorage.setItem(STORAGE_SHIFT_PLAN, JSON.stringify(next));
-    if (code === 'VACATION' || code === 'TU') {
+    if (
+      code === 'VACATION' ||
+      code === 'TU' ||
+      prevCode === 'VACATION' ||
+      prevCode === 'TU'
+    ) {
       const synced = await syncAndLoadVacations(next);
       setVacs(synced);
     }
@@ -269,10 +277,15 @@ export default function YearView() {
   }
 
   async function deleteShiftForDate(dateKey: string) {
+    const prevCode = plan[dateKey];
     const next = { ...plan };
     delete next[dateKey];
     setPlan(next);
     await AsyncStorage.setItem(STORAGE_SHIFT_PLAN, JSON.stringify(next));
+    if (prevCode === 'VACATION' || prevCode === 'TU') {
+      const synced = await syncAndLoadVacations(next);
+      setVacs(synced);
+    }
     setShowModal(false);
     setSelectedDate(null);
   }
@@ -701,6 +714,12 @@ export default function YearView() {
         <Text style={[styles.statText, { color: colors.onSurface }]}>FT: {monthStats.HOLIDAY}</Text>
         {monthStats.AZV > 0 && (
           <Text style={[styles.statText, { color: colors.primary }]}>AZV: {monthStats.AZV}</Text>
+        )}
+        {monthStats.MINUS > 0 && (
+          <Text style={[styles.statText, { color: '#ef4444' }]}>M-: {monthStats.MINUS}</Text>
+        )}
+        {monthStats.PLUS > 0 && (
+          <Text style={[styles.statText, { color: '#22c55e' }]}>M+: {monthStats.PLUS}</Text>
         )}
       </View>
 
