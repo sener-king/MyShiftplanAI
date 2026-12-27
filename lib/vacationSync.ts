@@ -68,21 +68,26 @@ export async function syncAndLoadVacations(planOverride?: ShiftPlanMap): Promise
   const plan = planOverride ?? parseShiftPlanRaw(rawPlan);
   const calendarBlocks = extractVacationBlocksFromPlan(plan);
 
-  let changed = false;
-  const merged = [...list];
+  const isCalendarAutoTitle = (title?: string) =>
+    title === 'Urlaub (Kalender)' || title === 'Tarifurlaub (Kalender)';
+
+  const manualEntries = list.filter((v) => !isCalendarAutoTitle(v.title));
+  const merged = [...manualEntries];
+
   for (const block of calendarBlocks) {
-    const alreadyCovered = merged.some(
+    const alreadyCovered = manualEntries.some(
       (v) => v.startDate <= block.startDate && v.endDate >= block.endDate
     );
     if (!alreadyCovered) {
       merged.push(block);
-      changed = true;
     }
   }
 
   merged.sort((a, b) => a.startDate.localeCompare(b.startDate));
-  if (changed) {
-    await AsyncStorage.setItem(STORAGE_VACATIONS, JSON.stringify(merged));
+  const prevJson = JSON.stringify(list);
+  const nextJson = JSON.stringify(merged);
+  if (prevJson !== nextJson) {
+    await AsyncStorage.setItem(STORAGE_VACATIONS, nextJson);
   }
   return merged;
 }
