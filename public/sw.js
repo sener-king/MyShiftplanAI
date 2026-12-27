@@ -3,7 +3,7 @@ const CACHE_NAME = 'myshiftplan-pwa-v1';
 self.addEventListener('install', (event) => {
   self.skipWaiting();
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(['/', '/manifest.json']))
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(['/MyShiftplanAI/', '/MyShiftplanAI/manifest.json']))
   );
 });
 
@@ -30,6 +30,6 @@ self.addEventListener('fetch', (event) => {
         }
         return response;
       })
-      .catch(() => caches.match(event.request).then((cached) => cached || caches.match('/')))
+      .catch(() => caches.match(event.request).then((cached) => cached || caches.match('/MyShiftplanAI/')))
   );
 });
