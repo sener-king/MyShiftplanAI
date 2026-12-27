@@ -1,6 +1,6 @@
 import { useState, useCallback } from 'react';
 import {
-  View, Text, ScrollView, TouchableOpacity, StyleSheet, Alert, Modal, Share,
+  View, Text, ScrollView, TouchableOpacity, StyleSheet, Alert, Modal, Share, Platform,
 } from 'react-native';
 import { useRouter, useFocusEffect } from 'expo-router';
 import AsyncStorage from '@react-native-async-storage/async-storage';
@@ -70,20 +70,25 @@ export default function VacationList() {
 
   async function deleteVacation(idx: number) {
     const target = vacs[idx];
+    const performDelete = async () => {
+      const updated = vacs.filter((_, i) => i !== idx);
+      await AsyncStorage.setItem('@vacations', JSON.stringify(updated));
+      await clearVacationFromPlan(target.startDate, target.endDate);
+      setVacs(updated);
+    };
+    const msg = `"${target.title || formatDate(target.startDate)}" wirklich löschen?`;
+    if (Platform.OS === 'web') {
+      if (typeof window !== 'undefined' && window.confirm(msg)) {
+        await performDelete();
+      }
+      return;
+    }
     Alert.alert(
       'Urlaub löschen',
-      `"${target.title || formatDate(target.startDate)}" wirklich löschen?`,
+      msg,
       [
         { text: 'Abbrechen', style: 'cancel' },
-        {
-          text: 'Löschen', style: 'destructive',
-          onPress: async () => {
-            const updated = vacs.filter((_, i) => i !== idx);
-            await AsyncStorage.setItem('@vacations', JSON.stringify(updated));
-            await clearVacationFromPlan(target.startDate, target.endDate);
-            setVacs(updated);
-          },
-        },
+        { text: 'Löschen', style: 'destructive', onPress: performDelete },
       ]
     );
   }

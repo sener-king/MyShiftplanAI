@@ -3,6 +3,7 @@ import {
   Alert,
   Modal,
   PanResponder,
+  Platform,
   ScrollView,
   StyleSheet,
   Text,
@@ -321,9 +322,16 @@ export default function YearView() {
     }
     const vacHit = vacs.find((v) => dateKey >= v.startDate && dateKey <= v.endDate);
     if (vacHit) {
+      const msg = `Am ${dateKey} ist Urlaub (${vacHit.title || 'Urlaub'}) hinterlegt. Trotzdem ändern?`;
+      if (Platform.OS === 'web') {
+        if (typeof window !== 'undefined' && window.confirm(msg)) {
+          openDayModal(dateKey);
+        }
+        return;
+      }
       Alert.alert(
         'Urlaub eingetragen',
-        `Am ${dateKey} ist Urlaub (${vacHit.title || 'Urlaub'}) hinterlegt. Trotzdem ändern?`,
+        msg,
         [
           { text: 'Abbrechen', style: 'cancel' },
           {
